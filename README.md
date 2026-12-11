@@ -1,4 +1,4 @@
-﻿# AcademicBridge
+﻿# Academic-Management-Portal
 
 An academic management portal for students, faculty and administrators, with groups, assignments, submissions and attendance workflows.
 
